@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">CoordinateDrawerApp</string>
+    <string name="values_table_title">Таблица значений точек</string>
+    <string name="smoothing">Сглаживание</string>
+    <string name="center">В Центр</string>
+    <string name="save_graph">Сохранить график</string>
+    <string name="saved_placeholder">Сохранено: %1$s</string>
+    <string name="couldnt_save">Не удалось сохранить</string>
+    <string name="enter_positive_number">Введите положительное число</string>
+    <string name="server_error">Ошибка сервера</string>
+    <string name="network_error">Проблема сети</string>
+    <string name="unknown_error">Неизвестная ошибка</string>
+</resources>
